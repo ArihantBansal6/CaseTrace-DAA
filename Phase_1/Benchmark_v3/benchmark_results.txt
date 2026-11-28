@@ -1,0 +1,31 @@
+CASETRACE - BENCHMARK V3
+
+Dataset: Real Indian Judgments
+Search Pattern: loan
+Repetitions: 1000 per algorithm per file
+
+File: 101.txt
+Size: 33215 bytes (32.44 KB)
+Naive Matches: 25
+KMP Matches: 25
+Naive Average Time: 0.000056000 seconds
+KMP Average Time: 0.000048000 seconds
+Positions Identical: Yes
+
+File: 102.txt
+Size: 20511 bytes (20.03 KB)
+Naive Matches: 0
+KMP Matches: 0
+Naive Average Time: 0.000037000 seconds
+KMP Average Time: 0.000021000 seconds
+Positions Identical: Yes
+
+File: 103.txt
+Size: 41413 bytes (40.44 KB)
+Naive Matches: 0
+KMP Matches: 0
+Naive Average Time: 0.000073000 seconds
+KMP Average Time: 0.000069000 seconds
+Positions Identical: Yes
+
+Conclusion: KMP was faster in these three measurements. Further repeated trials and controlled synthetic inputs are required.

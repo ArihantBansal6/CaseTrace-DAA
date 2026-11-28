@@ -1,0 +1,50 @@
+# CASETRACE - BENCHMARK V4
+
+**Test:** Synthetic Dataset Performance Comparison
+
+**Algorithms:** Naive String Matching and KMP
+
+**Search Pattern:** loan
+
+**Repetitions:** 1000 per algorithm per file
+
+## Benchmark Results
+
+| File | Size (bytes) | Matches | Naive Time (s) | KMP Time (s) |
+|---|---:|---:|---:|---:|
+| 10KB.txt | 10,240 | 233 | 0.000015000 | 0.000017000 |
+| 100KB.txt | 102,400 | 2,327 | 0.000143000 | 0.000143000 |
+| 1MB.txt | 1,048,576 | 23,831 | 0.001452000 | 0.001629000 |
+| 5MB.txt | 5,242,880 | 119,156 | 0.007402000 | 0.009299000 |
+
+## Correctness Verification
+
+- Match counts were identical for both algorithms in all four tests.
+- Position verification was not performed in count-only mode.
+- All four files loaded successfully.
+
+## Complexity Analysis
+
+Naive String Matching:
+
+- Worst-case time: O(n × m)
+- Auxiliary space: O(1)
+
+KMP String Matching:
+
+- Worst-case time: O(n + m)
+- Auxiliary space: O(m)
+
+Where n is the text length and m is the pattern length.
+
+## Observations
+
+Naive Search was faster in three tests and tied with KMP in the 100 KB test.
+
+Both algorithms showed increasing execution time as file size increased.
+
+These results apply to the repeated synthetic text and the short search pattern used in this experiment.
+
+## Conclusion
+
+Both algorithms produced identical match counts. Naive Search performed better on this particular dataset, but further adversarial testing is needed to compare their worst-case behaviour.

@@ -1,0 +1,13 @@
+CASETRACE - BENCHMARK V1
+
+Dataset: Real Indian Judgment (101.txt)
+Search Pattern: loan
+Repetitions: 1000
+
+Naive Matches: 25
+KMP Matches: 25
+
+Naive Average Time: 0.000057000 seconds
+KMP Average Time: 0.000055000 seconds
+
+Result: Match counts are equal.
